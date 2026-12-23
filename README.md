@@ -42,6 +42,11 @@ Es muss nichts installiert werden, und Internet braucht der Simulator nicht.
 | T / V | Thermik / Wind sichtbar machen |
 | P oder Esc | Pause und Menü |
 
+## Gefällt dir der Simulator?
+Er ist kostenlos. Wenn du mich unterstützen magst, freue ich mich über eine kleine Spende: **[Mit PayPal unterstützen](https://paypal.me/rcsecondhand)**
+
+---
+
 Der Simulator ist zum Üben und zum Spaß da. Er ersetzt keine Flugausbildung.
 
 © UR 2026. Alle Rechte vorbehalten. Das mitgelieferte Python steht unter seiner eigenen Lizenz.
