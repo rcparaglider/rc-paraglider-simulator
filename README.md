@@ -2,12 +2,16 @@
 
 Gleitschirm fliegen am Computer: abheben, Thermik suchen, sanft landen. Für Einsteiger, für Modellflieger und für alle, die einfach mal abheben wollen.
 
+## ⬇ [Simulator herunterladen (ZIP, 10 MB)](https://github.com/rcparaglider/rc-paraglider-simulator/releases/latest/download/RC-Paraglider-Simulator-1.0.zip)
+
+**Bitte diesen Link nehmen**, nicht den grünen Knopf „Code“. Dort bekommst du nur diesen Text und die Bilder, nicht den Simulator.
+
 ![Flug in den Alpen](bilder/alpen.jpg)
 
 ## Herunterladen und starten
-1. Rechts unter **Releases** die Datei `RC-Paraglider-Simulator-1.0.zip` herunterladen.
+1. [RC-Paraglider-Simulator-1.0.zip](https://github.com/rcparaglider/rc-paraglider-simulator/releases/latest/download/RC-Paraglider-Simulator-1.0.zip) herunterladen.
 2. ZIP entpacken: Rechtsklick, dann „Alle extrahieren“.
-3. Im neuen Ordner doppelt auf **Simulator starten** klicken.
+3. Im neuen Ordner doppelt auf **Simulator starten** klicken. Eine Exe-Datei zum Installieren gibt es nicht, das ist richtig so.
 
 Es muss nichts installiert werden, und Internet braucht der Simulator nicht.
 
